@@ -1,0 +1,29 @@
+version = 1
+
+# Original files from https://github.com/etl-spmn/etl
+[[annotations]]
+path = [
+    "README.md",
+    "simple_examples.e",
+    "e/container.e",
+    "e/deque.e",
+    "e/etl_top.e",
+    "e/iterator.e",
+    "e/keyed_multi_set.e",
+    "e/keyed_set.e",
+    "e/linked_list.e",
+    "e/vector.e",
+    "etl_edoc/**",
+]
+SPDX-FileCopyrightText = "2014 Cadence Design Systems, Inc."
+SPDX-License-Identifier = "Apache-2.0"
+
+# Files added or rewritten in this fork
+[[annotations]]
+path = [
+    ".gitattributes",
+    ".gitignore",
+    "REUSE.toml",
+]
+SPDX-FileCopyrightText = "e1647 contributors"
+SPDX-License-Identifier = "Apache-2.0"
