@@ -27,3 +27,12 @@ path = [
 ]
 SPDX-FileCopyrightText = "e1647 contributors"
 SPDX-License-Identifier = "Apache-2.0"
+
+# Written for this fork, with text from the original README.md
+[[annotations]]
+path = "PACKAGE_README.txt"
+SPDX-FileCopyrightText = [
+    "2014 Cadence Design Systems, Inc.",
+    "e1647 contributors",
+]
+SPDX-License-Identifier = "Apache-2.0"

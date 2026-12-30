@@ -1,8 +1,9 @@
+// Modified by e1647 contributors, see README.md.
 <'
 
 package etl;
 
-import e/container.e;
+import container;
 
 // Implements keyed_set, based on regular "list (key:it) of <type>". (A data structure similar to 
 // "list (key:<field>) of <type>" will be implemented as keyed_map.) The difference is that the methods 

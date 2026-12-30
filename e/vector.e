@@ -1,8 +1,9 @@
+// Modified by e1647 contributors, see README.md.
 <'
 
 package etl;
 
-import e/container.e;
+import container;
 
 // Effectively is a wrapper for regular list. Can be extended by user for build-in functionality.
 template struct vector of <type> like container of <type> {

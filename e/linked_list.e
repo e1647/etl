@@ -1,8 +1,9 @@
+// Modified by e1647 contributors, see README.md.
 <'
 
 package etl;
 
-import e/container.e;
+import container;
 
 // Used for internal data structure.
 package template struct llist_node of <type> like base_struct {

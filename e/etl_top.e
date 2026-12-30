@@ -16,16 +16,17 @@
 //   the License for the specific language governing
 //   permissions and limitations under the License.
 //----------------------------------------------------------------------
+// Modified by e1647 contributors, see README.md.
 
 <'
 
 //Top file for etl.
 
-import e/deque.e;
-import e/vector.e;
-import e/linked_list.e;
-import e/keyed_set.e;
-import e/keyed_multi_set.e;
+import deque;
+import vector;
+import linked_list;
+import keyed_set;
+import keyed_multi_set;
 
 // TODO
 // implementation of all pseudo-methods as macros - for 14.2

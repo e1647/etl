@@ -16,10 +16,11 @@
 //   the License for the specific language governing
 //   permissions and limitations under the License.
 //----------------------------------------------------------------------
+// Modified by e1647 contributors, see README.md.
 
 <'
 package etl;
-import e/iterator.e;
+import iterator;
 
 // Abstract ordered container template. 
 // It declares an API, similar to API of regular list, which is implemented by specific containers.

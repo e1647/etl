@@ -16,12 +16,13 @@
 //   the License for the specific language governing
 //   permissions and limitations under the License.
 //----------------------------------------------------------------------
+// Modified by e1647 contributors, see README.md.
 
 <'
 
 package etl;
 
-import e/container.e;
+import container;
 
 #define INCREASE_SIZE 2;
 #define REDUCE_SIZE 4;
